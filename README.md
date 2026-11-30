@@ -13,7 +13,6 @@
 <table cellpadding="20" cellspacing="0">
   <tr>
     <td valign="middle" width="50%">
-      <h2 align="left">I code with</h2>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
       <img width="24" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
